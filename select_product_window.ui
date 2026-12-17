@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SelectProductWindow</class>
+ <widget class="QWidget" name="SelectProductWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Обувной магазин «Чудо Обувь» — Выбор товара</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Чудо Обувь.ico</normaloff>Чудо Обувь.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #FFFFFF; font-family: Calibri; font-size: 11pt;</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLineEdit" name="searchProductEdit">
+     <property name="placeholderText">
+      <string>Поиск товара по наименованию</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QListWidget" name="productsListWidget"/>
+   </item>
+   <item>
+    <widget class="QPushButton" name="chooseProductButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Выбрать товар</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="backButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Назад</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

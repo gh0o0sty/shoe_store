@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ProductViewWindow</class>
+ <widget class="QWidget" name="ProductViewWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>364</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Обувной магазин «Чудо Обувь» — Просмотр товара</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Чудо Обувь.ico</normaloff>Чудо Обувь.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #FFFFFF; font-family: Calibri; font-size: 11pt;</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="productImageLabel">
+     <property name="minimumSize">
+      <size>
+       <width>380</width>
+       <height>200</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>TextLabel</string>
+     </property>
+     <property name="alignment">
+      <set>Qt::AlignCenter</set>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QLabel" name="infoLabel">
+     <property name="text">
+      <string>TextLabel</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QComboBox" name="sizeComboBox"/>
+   </item>
+   <item>
+    <widget class="QLineEdit" name="qtyEdit">
+     <property name="placeholderText">
+      <string>Количество пар</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="addToCartButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Добавить в корзину</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="backButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Назад</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

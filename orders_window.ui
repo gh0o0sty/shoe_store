@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrdersWindow</class>
+ <widget class="QWidget" name="OrdersWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>380</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Обувной магазин «Чудо Обувь» — Заказы</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Чудо Обувь.ico</normaloff>Чудо Обувь.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #FFFFFF; font-family: Calibri; font-size: 11pt;</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="ordersLabel">
+     <property name="text">
+      <string>Список оформленных заказов</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QListWidget" name="ordersListWidget"/>
+   </item>
+   <item>
+    <widget class="QPushButton" name="openDetailsButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Состав заказа</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="addOrderButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Добавить заказ</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="deleteOrderButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Удалить заказ</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="backButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Назад</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

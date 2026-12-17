@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>OrderDetailsWindow</class>
+ <widget class="QWidget" name="OrderDetailsWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>400</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Обувной магазин «Чудо Обувь» — Состав заказа</string>
+  </property>
+  <property name="windowIcon">
+   <iconset>
+    <normaloff>Чудо Обувь.ico</normaloff>Чудо Обувь.ico</iconset>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: #FFFFFF; font-family: Calibri; font-size: 11pt;</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QLabel" name="orderHeaderLabel">
+     <property name="text">
+      <string>Заказ №1</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="dateRowWidget" native="true">
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="dateLabel">
+        <property name="text">
+         <string>Дата заказа:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QDateEdit" name="orderDateEdit">
+        <property name="currentSection">
+         <enum>QDateTimeEdit::YearSection</enum>
+        </property>
+        <property name="displayFormat">
+         <string>yyyy-MM-dd</string>
+        </property>
+        <property name="calendarPopup">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="saveDateButton">
+        <property name="styleSheet">
+         <string notr="true">background-color: #70B2AF;</string>
+        </property>
+        <property name="text">
+         <string>Сохранить дату</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QListWidget" name="orderItemsListWidget"/>
+   </item>
+   <item>
+    <widget class="QLabel" name="totalSumLabel">
+     <property name="text">
+      <string>Итоговая сумма по заказу: 0 руб.</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="deleteItemButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Удалить позицию</string>
+     </property>
+    </widget>
+   </item>
+   <item>
+    <widget class="QPushButton" name="backButton">
+     <property name="styleSheet">
+      <string notr="true">background-color: #70B2AF;</string>
+     </property>
+     <property name="text">
+      <string>Назад</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
